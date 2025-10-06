@@ -1,0 +1,16 @@
+body {background-color: rgb(25, 197, 139);}
+h1 {color: rgb(17, 0, 255); font-size: 30px; text-align: center;}
+body {background-image: rgb(25, 197, 139);}
+p{color: rgb(0, 0, 0);}
+img{height: 100px;width: 70px;}
+.imagen1 {height:100px ;width:100px ;}
+button {
+    
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    padding: 8px 15px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+
+}
